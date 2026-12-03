@@ -10,6 +10,11 @@ depends:
   - name: B9PartSwitch
 recommends:
   - name: CommunityCategoryKit
+suggests:
+  - name: ZTheme
+  - name: OverkillPlumes
+supports:
+  - name: OverkillPlumes
 install:
   - find: Core
     install_to: GameData/LostSunsAdapted
