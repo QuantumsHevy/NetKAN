@@ -1,10 +1,12 @@
 identifier: LostSunsHighPowerReactors
 name: Lost Suns High Power Reactors
-abstract: 
+abstract: Ways to generate massive amounts of electric charge
 $kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted/asset_match/HighPowerReactors'
 $vref: '#/ckan/ksp-avc'
 tags:
   - parts
+  - config
+  - resources
 depends:
   - name: ModuleManager
   - name: B9PartSwitch
