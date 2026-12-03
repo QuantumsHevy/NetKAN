@@ -1,6 +1,6 @@
 identifier: LostSunsCrunchDrives
-name: Lost Suns Crunch Drives
-abstract: Casimir "crunch" drives of varying make and model
+name: LSA - Crunch Drives
+abstract: Casimir "crunch" drives of various makes and models
 $kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted/asset_match/CrunchDrives'
 $vref: '#/ckan/ksp-avc'
 tags:
@@ -11,8 +11,16 @@ depends:
   - name: LostSunsAdapted
 recommends:
   - name: CommunityTechTree
-  - name: Tweakscale
   - name: VABOrganizer
+suggests:
+  - name: EditorExtensionsRedux
+  - name: KerbalJointReinforcementContinued
+  - name: HangerExtenderExtended
+  - name: ReStock
+  - name: SterlingSystemsThermals
+  - name: SterlingSystemsStructural
+supports:
+  - name: Blueshift
 install:
   - find: CrunchDrives
     install_to: GameData/LostSunsAdapted
