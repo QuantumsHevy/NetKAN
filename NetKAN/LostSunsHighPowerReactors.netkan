@@ -1,6 +1,6 @@
 identifier: LostSunsHighPowerReactors
-name: Lost Suns High Power Reactors
-abstract: Ways to generate massive amounts of electric charge
+name: LSA - High Power Reactors
+abstract: More ways to generate massive amounts of electric charge
 $kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted/asset_match/HighPowerReactors'
 $vref: '#/ckan/ksp-avc'
 tags:
@@ -16,8 +16,11 @@ recommends:
   - name: CommunityTechTree
   - name: CommunityResourcePack
   - name: SystemHeat
-  - name: Tweakscale
   - name: VABOrganizer
+suggests:
+  - name: HeatControl
+  - name: NearFutureElectrical
+  - name: SterlingSystemsThermals
 install:
   - find: HighPowerReactors
     install_to: GameData/LostSunsAdapted
