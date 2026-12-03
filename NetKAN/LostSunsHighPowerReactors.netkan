@@ -1,0 +1,21 @@
+identifier: LostSunsHighPowerReactors
+name: Lost Suns High Power Reactors
+abstract: 
+$kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted/asset_match/HighPowerReactors'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - parts
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+  - name: LostSunsAdapted
+recommends:
+  - name: FarFutureTechnologies
+  - name: CommunityTechTree
+  - name: CommunityResourcePack
+  - name: SystemHeat
+  - name: Tweakscale
+  - name: VABOrganizer
+install:
+  - find: HighPowerReactors
+    install_to: GameData/LostSunsAdapted
