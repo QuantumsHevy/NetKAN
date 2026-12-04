@@ -16,7 +16,6 @@ suggests:
   - name: EditorExtensionsRedux
   - name: KerbalJointReinforcementContinued
   - name: HangerExtenderExtended
-  - name: ReStock
   - name: SterlingSystemsThermals
   - name: SterlingSystemsStructural
 supports:
